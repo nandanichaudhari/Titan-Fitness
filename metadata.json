@@ -1,0 +1,6 @@
+{
+  "name": "TITAN FITNESS",
+  "description": "A hyper-premium, cinematic, fully immersive 3D gym experience. Unleash your potential.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
